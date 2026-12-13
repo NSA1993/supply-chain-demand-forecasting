@@ -1,0 +1,25 @@
+{
+  "data": "synthetic",
+  "n_skus": 12,
+  "observations": 576,
+  "holdout_start": "2025-07-01",
+  "holdout_end": "2025-12-01",
+  "holdout_rows": 72,
+  "evaluation": "one-step-ahead with observed history; model fixed before holdout",
+  "best_by_WAPE": "random_forest",
+  "metrics": {
+    "seasonal_naive": {
+      "MAE": 14.0,
+      "WAPE_percent": 9.88816951147734
+    },
+    "moving_average_3": {
+      "MAE": 14.458333333333334,
+      "WAPE_percent": 10.211889346674514
+    },
+    "random_forest": {
+      "MAE": 13.180555555555555,
+      "WAPE_percent": 9.309397684912694
+    }
+  },
+  "note": "Experimental results on simulated data, not evidence of production performance."
+}
